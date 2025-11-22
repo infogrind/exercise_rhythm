@@ -1,0 +1,16 @@
+.DS_Store
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Generated audio files
+*.aiff
+*.mp3
+
+# Virtual environments
+.venv
